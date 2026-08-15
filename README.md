@@ -22,6 +22,8 @@ git clone https://github.com/abhay-singh2005/spotify-clone.git
 cd spotify-clone
 
 Open index.html in your browser or use Live Server in VS Code.
+screenshot - <img width="1366" height="639" alt="image" src="https://github.com/user-attachments/assets/870eda8a-8243-42e7-a0e9-2c49ddffabe2" />
+
 
 Author
 
